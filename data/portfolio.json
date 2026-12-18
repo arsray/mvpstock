@@ -1,24 +1,23 @@
 {
-  "as_of_trade_date": "2026-12-16",
+  "as_of_trade_date": "2026-12-17",
   "bench_anchor_date": "2026-05-06",
   "bench_units": 136.27134,
-  "cash_usd": 7743.02,
+  "cash_usd": 8731.56,
   "initial_cash_usd": 100000.0,
   "positions_shares": {
     "AAPL": 25,
     "AMZN": 35,
-    "COST": 4,
-    "DIS": 162,
-    "GOOGL": 43,
+    "DIS": 179,
+    "GOOGL": 24,
     "HD": 17,
-    "JNJ": 13,
     "KO": 66,
-    "META": 34,
-    "NFLX": 194,
+    "META": 36,
+    "NFLX": 267,
     "PEP": 22,
-    "PG": 101,
-    "TSLA": 24,
-    "V": 35
+    "PG": 76,
+    "TSLA": 9,
+    "UNH": 27,
+    "V": 45
   },
   "schema_version": 1
 }
